@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Portfolio content (profile, education, skills, projects, links) lives in `src/lib/portfolio.ts`; sections in `src/components/portfolio/` read from it. Why: one place to update facts, and the resume must match.
+- The downloadable resume is a prebuilt static PDF in `public/downloads/`; regenerate it when portfolio facts change. Why: no PDF library in the page.
+- The contact form submits through a server function that stores the message in `contact_submissions` with the admin client, then calls `notifyOwner`. Why: visitors must never read or write the table directly.

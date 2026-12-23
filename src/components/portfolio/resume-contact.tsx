@@ -1,3 +1,4 @@
+import { Link } from "@tanstack/react-router";
 import { Download, FileText, Mail, MapPin, Phone } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
@@ -37,10 +38,10 @@ export function Resume() {
               </a>
             </Button>
             <Button asChild variant="soft" size="pill">
-              <a href={profile.resumeHref} target="_blank" rel="noreferrer">
+              <Link to="/resume" target="_blank">
                 <FileText />
-                View in browser
-              </a>
+                View Resume
+              </Link>
             </Button>
           </div>
         </div>

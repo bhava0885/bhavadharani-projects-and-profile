@@ -12,6 +12,7 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/bhavadharani-nandhakumar-878102333",
   resumeHref: "/downloads/N_Bhavadharani_Resume.pdf",
   resumeFile: "N_Bhavadharani_Resume.pdf",
+  resumeImage: "/downloads/N_Bhavadharani_Resume.png",
 } as const;
 
 export const navLinks = [
